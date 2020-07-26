@@ -44,6 +44,8 @@
 #include "qd_utils.h"
 #include "gr_alloc_interface.h"
 
+#define SIZE_2MB 0x200000
+
 using std::shared_ptr;
 using std::vector;
 
